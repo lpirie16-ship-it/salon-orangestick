@@ -65,7 +65,7 @@
 <title>豊橋のネイルサロン Orange Stick（オレンジスティック）｜前田南町・駐車場10台以上</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Zen+Kaku+Gothic+New:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Zen+Kaku+Gothic+New:wght@300;400;500&family=DM+Mono:wght@400;500&family=Zen+Old+Mincho:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
 .hero {
@@ -196,7 +196,33 @@
 .voice-text { font-size: 13px; line-height: 1.85; color: var(--deep); margin-bottom: .75rem; }
 .voice-name { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; color: var(--stone); }
 
+/* ── NEWS / 金沢校キャンペーン ── */
+.kz-card { position:relative; overflow:hidden; margin-top:2rem; background:#1E2F4A; color:#FBF6EC; border-radius:10px; padding:2.5rem 2.25rem; border:1px solid #B08A3E; }
+.kz-flake { position:absolute; width:30px; height:24px; background:#C9A55A; opacity:.55; border-radius:2px 8px 3px 6px; }
+.kz-date { font-family:var(--mono); font-size:10px; letter-spacing:.2em; color:#C9A55A; margin-bottom:.8rem; }
+.kz-title { font-family:'Zen Old Mincho', var(--serif), serif; font-weight:600; font-size:clamp(1.6rem,4vw,2.3rem); line-height:1.35; margin-bottom:.6rem; }
+.kz-period { font-size:13px; color:#C9A55A; margin-bottom:1rem; }
+.kz-lead { font-size:13.5px; line-height:1.95; max-width:620px; color:rgba(251,246,236,.85); }
+.kz-coll { margin:1.5rem 0; padding:1rem 1.25rem; border-left:3px solid #B08A3E; background:rgba(255,255,255,.05); }
+.kz-coll-tag { font-size:11px; color:#C9A55A; letter-spacing:.1em; }
+.kz-coll-name { font-family:'Zen Old Mincho', var(--serif), serif; font-size:1.3rem; margin:.2rem 0 .3rem; }
+.kz-coll p { font-size:12.5px; color:rgba(251,246,236,.8); }
+.kz-benefits { list-style:none; display:grid; gap:.6rem; margin-bottom:1.75rem; }
+.kz-benefits li { font-size:13.5px; line-height:1.7; display:flex; gap:.9rem; align-items:baseline; }
+.kz-benefits span { font-family:var(--serif); font-size:1.4rem; color:#C9A55A; min-width:1.8rem; }
+.kz-benefits b { font-weight:500; color:#fff; }
+.kz-btns { display:flex; gap:1rem; flex-wrap:wrap; }
+.kz-btn-note { font-size:12.5px; color:#C9A55A; margin-bottom:.6rem; }
+.kz-outline { border-color:rgba(251,246,236,.5) !important; color:#FBF6EC !important; }
+.news-list { list-style:none; margin-top:1.75rem; border-top:1px solid var(--rule); }
+.news-list li { display:flex; gap:1rem; align-items:baseline; flex-wrap:wrap; padding:.9rem 0; border-bottom:1px solid var(--rule); font-size:13.5px; }
+.news-date { font-family:var(--mono); font-size:12px; color:var(--stone); }
+.news-tag { font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--terra); border:1px solid var(--terra); padding:0 .5rem; border-radius:2px; }
+.news-list a { color:var(--deep); text-decoration:none; }
+.news-list a:hover { color:var(--terra); }
+
 @media (max-width: 680px) {
+  .kz-card { padding:2rem 1.4rem; }
   .hero { grid-template-columns: 1fr; }
   .hero-right { min-height: 50vw; }
   .strength-grid { grid-template-columns: 1fr; }
@@ -247,6 +273,44 @@
   </div>
 </div>
 </div>
+
+<!-- NEWS -->
+<section id="news" style="padding-bottom:2rem">
+  <div class="container">
+    <div class="sec-eyebrow">News</div>
+    <h2 class="sec-h2 reveal">お知らせ</h2>
+
+    <article class="kz-card reveal" id="kanazawa-campaign">
+      <div class="kz-flake" style="top:18px;right:40px;transform:rotate(18deg)"></div>
+      <div class="kz-flake" style="top:70px;right:110px;width:14px;height:11px;transform:rotate(52deg)"></div>
+      <div class="kz-flake" style="bottom:30px;right:26px;width:22px;height:17px;transform:rotate(-12deg)"></div>
+      <div class="kz-date">2026.12 ／ CAMPAIGN</div>
+      <div class="kz-coll-tag">ネイルスクール オレンジスティック</div>
+      <h3 class="kz-title">金沢校オープン記念<br>感謝キャンペーン</h3>
+      <p class="kz-period">期間：2026年12月10日（木）〜 2027年1月10日（日）</p>
+      <p class="kz-lead">日頃のご愛顧に感謝をこめて。ネイルスクール金沢校の開校を記念し、期間限定のキャンペーンを開催します。</p>
+      <div class="kz-coll">
+        <div class="kz-coll-tag">期間限定・数量限定デザイン</div>
+        <div class="kz-coll-name">金沢コレクション</div>
+        <p>金箔や加賀五彩をモチーフにした特別なデザインです。</p>
+      </div>
+      <ol class="kz-benefits">
+        <li><span>01</span><div>期間中にご来店の方に、<b>金箔アート1本プレゼント</b></div></li>
+        <li><span>02</span><div>お友達をご紹介いただくと、<b>おふたりに「スパルーチェ ハンドクリーム」プレゼント</b></div></li>
+      </ol>
+      <p class="kz-btn-note">ご予約はお電話・LINEから</p>
+      <div class="kz-btns">
+        <a href="tel:0532563778" class="btn btn-primary">電話で予約 0532-56-3778</a>
+        <a href="https://line.me/ti/p/@977cdpja" target="_blank" class="btn btn-outline kz-outline">LINEで予約（@977cdpja）</a>
+      </div>
+    </article>
+
+    <ul class="news-list reveal">
+      <li><span class="news-date">2026.12</span><span class="news-tag">CAMPAIGN</span><a href="#kanazawa-campaign">金沢校オープン記念 感謝キャンペーンを開催します</a></li>
+      <li><span class="news-date">2026.12</span><span class="news-tag">SCHOOL</span><a href="https://school.orangestick360.com/" target="_blank">ネイルスクール オレンジスティック 金沢校（金沢市駅西本町）が開校。1期生を募集中です</a></li>
+    </ul>
+  </div>
+</section>
 
 <!-- 3 STRENGTHS -->
 <section>
