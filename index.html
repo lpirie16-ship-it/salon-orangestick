@@ -207,9 +207,8 @@
 .kz-coll-tag { font-size:11px; color:#C9A55A; letter-spacing:.1em; }
 .kz-coll-name { font-family:'Zen Old Mincho', var(--serif), serif; font-size:1.3rem; margin:.2rem 0 .3rem; }
 .kz-coll p { font-size:12.5px; color:rgba(251,246,236,.8); }
-.kz-coll { display:flex; gap:1.25rem; align-items:center; }
-.kz-coll-text { flex:1 1 0; min-width:0; }
-.kz-coll-photo { flex-shrink:0; margin:0; text-align:center; }
+.kz-coll-photo { margin:1.5rem 0 0; display:inline-block; text-align:center; }
+.kz-coll-photo + .kz-coll { margin-top:.75rem; }
 .kz-coll-photo img { display:block; width:96px; height:128px; object-fit:cover; object-position:center 35%; border-radius:6px; border:2px solid #C9A55A; }
 .kz-coll-photo figcaption { font-size:10px; color:rgba(251,246,236,.75); margin-top:.3rem; letter-spacing:.04em; }
 .kz-benefits { list-style:none; display:grid; gap:.6rem; margin-bottom:1.75rem; }
@@ -294,16 +293,14 @@
       <h3 class="kz-title">金沢校オープン記念<br>感謝キャンペーン</h3>
       <p class="kz-period">期間：2026年12月10日（木）〜 2027年1月10日（日）</p>
       <p class="kz-lead">日頃のご愛顧に感謝をこめて。ネイルスクール金沢校の開校を記念し、期間限定のキャンペーンを開催します。</p>
+      <figure class="kz-coll-photo">
+        <img src="images/kanazawa-collection.jpg" alt="金沢コレクションのネイルデザイン例（深紅に金箔・水引・リボン）" width="96" height="128" loading="lazy">
+        <figcaption>※イメージです</figcaption>
+      </figure>
       <div class="kz-coll">
-        <div class="kz-coll-text">
-          <div class="kz-coll-tag">期間限定・数量限定デザイン</div>
-          <div class="kz-coll-name">金沢コレクション</div>
-          <p>金箔や加賀五彩をモチーフにした特別なデザインです。</p>
-        </div>
-        <figure class="kz-coll-photo">
-          <img src="images/kanazawa-collection.jpg" alt="金沢コレクションのネイルデザイン例（深紅に金箔・水引・リボン）" width="96" height="128" loading="lazy">
-          <figcaption>※イメージです</figcaption>
-        </figure>
+        <div class="kz-coll-tag">期間限定・数量限定デザイン</div>
+        <div class="kz-coll-name">金沢コレクション</div>
+        <p>金箔や加賀五彩をモチーフにした特別なデザインです。</p>
       </div>
       <ol class="kz-benefits">
         <li><span>01</span><div>期間中にご来店の方に、<b>金箔アート1本プレゼント</b></div></li>
