@@ -2,15 +2,15 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --blush:   #F2E8E1;
-  --peach:   #E8A87C;
-  --terra:   #C4704A;
-  --deep:    #3D2B1F;
-  --cream:   #FAF7F4;
-  --stone:   #8C7B72;
-  --light:   #F7F0EB;
+  --blush:   #F9E4EA;
+  --peach:   #F2A7BB;
+  --terra:   #D4587E;
+  --deep:    #4A2A35;
+  --cream:   #FDF8F9;
+  --stone:   #8E7780;
+  --light:   #FBEFF2;
   --white:   #FFFFFF;
-  --rule:    rgba(61,43,31,.10);
+  --rule:    rgba(74,42,53,.10);
   --serif:   'Cormorant Garamond', Georgia, serif;
   --sans:    'Zen Kaku Gothic New', 'Noto Sans JP', sans-serif;
   --mono:    'DM Mono', monospace;
